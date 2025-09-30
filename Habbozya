@@ -1,0 +1,8 @@
+my-business-website/
+│
+├── index.html       <-- main website file (already includes all HTML, CSS, JS)
+├── assets/
+│   ├── hero.jpg     <-- replace with your own hero image if desired
+│   ├── service1.jpg <-- optional images for services
+│   ├── service2.jpg
+│   └── service3.jpg
